@@ -1,0 +1,151 @@
+{
+	"name": "Rust Theme",
+	"semanticHighlighting": true,
+	"colors": {
+		"editor.background": "#2B2C2D",
+		"editor.foreground": "#C5C5C5",
+		"editor.selectionBackground": "#204182cc",
+		"editor.lineHighlightBackground": "#ffffff0b",
+		"editorGutter.background": "#ffffff0b",
+		"titleBar.activeBackground": "#ffffff1a",
+		"titleBar.inactiveBackground": "#ffffff10",
+		"titleBar.activeForeground": "#C5C5C5",
+		"sideBar.border": "#ffffff1a",
+		"sideBar.background": "#2B2C2D",
+		"statusBar.foreground": "#C5C5C5",
+		"statusBar.background": "#ffffff1a",
+		"tab.activeBackground": "#ffffff1a",
+		"tab.inactiveBackground": "#ffffff0b",
+		"editorSuggestWidget.background": "#303030",
+		"editorSuggestWidget.highlightForeground": "#cc6e2f",
+		"editorSuggestWidget.selectedBackground": "#204182cc",
+		"badge.background": "#ffffff1a",
+		"activityBar.background": "#ffffff1a",
+		"activityBarBadge.background": "#007acc"
+	},
+	"tokenColors": [
+		{
+			"name": "Comment",
+			"scope": "comment",
+			"settings": {
+				"foreground": "#757575"
+			}
+		},
+		{
+			"name": "Operator",
+			"scope": "keyword.operator",
+			"settings": {
+				"foreground": "#C5C5C5"
+			}
+		},
+		{
+			"name": "String",
+			"scope": "string",
+			"settings": {
+				"foreground": "#769368"
+			}
+		},
+		{
+			"name": "String Interpolation Punctuation",
+			"scope": "punctuation.definition.interpolation.rust",
+			"settings": {
+				"foreground": "#97B18B"
+			}
+		},
+		{
+			"name": "String Interpolation",
+			"scope": "meta.interpolation.rust",
+			"settings": {
+				"foreground": "#C5C5C5"
+			}
+		},
+		{
+			"name": "Number",
+			"scope": "constant",
+			"settings": {
+				"foreground": "#C5C5C5"
+			}
+		},
+		{
+			"name": "Attribute Punctuation",
+			"scope": "meta.attribute.rust",
+			"settings": {
+				"foreground": "#C5C5C5"
+			}
+		},
+		{
+			"name": "Built-in constant",
+			"scope": "constant.language",
+			"settings": {
+				"foreground": "#E4A46C"
+			}
+		},
+		{
+			"name": "Keyword",
+			"scope": "keyword, storage.modifier, storage.type",
+			"settings": {
+				"foreground": "#E4A46C"
+			}
+		},
+		{
+			"name": "Type",
+			"scope": "entity.name.type, meta.return.type, meta.type.annotation, meta.type.parameters, support.type.primitive",
+			"settings": {
+				"foreground": "#8FB1CF"
+			}
+		},
+		{
+			"name": "Function",
+			"scope": "support.function, entity.name.function",
+			"settings": {
+				"foreground": "#F0C47D"
+			}
+		},
+	],
+	"semanticTokenColors": {
+		// attributes
+		"attribute:rust": "#C5C5C5",
+		"function.attribute:rust": "#C5C5C5",
+		"*.attribute:rust": "#C5C5C5",
+		"derive:rust": "#97B18B",
+		"string:rust": "#769368",
+		//
+		// keywords
+		"keyword:rust": "#E4A46C",
+		//
+		// modules
+		"namespace:rust": "#C5C5C5",
+		//
+		// types
+		"builtinType:rust": "#8FB1CF",
+		"type:rust": "#8FB1CF",
+		"typeParameter:rust": "#8FB1CF",
+		"struct:rust": "#8FB1CF",
+		"enum:rust": "#8FB1CF",
+		//
+		// traits
+		"interface:rust": "#97B18B",
+		//
+		// lifetimes
+		"lifetime:rust": "#8fb1ce",
+		//
+		// enum variants
+		"enumMember:rust": "#97B18B",
+		//
+		// functions
+		"function:rust": "#F0C47D",
+		"macro:rust": "#F0C47D",
+		"method:rust": "#F0C47D",
+		//
+		// variables
+		"variable:rust": "#c5c5c5",
+		"property:rust": "#C5C5C5",
+		"member:rust": "#C5C5C5",
+		//
+		// labels
+		"label:rust": "#C5C5C5",
+		//
+		// doc comment code
+		"*.injected:rust": "#757575",
+	}
+}

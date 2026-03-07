@@ -1,0 +1,25 @@
+{
+	"name": "rust-theme",
+	"displayName": "Rust Theme",
+	"description": "A theme for Rust",
+	"version": "0.0.1",
+	"engines": {
+		"vscode": "^1.84.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "Rust Theme",
+				"uiTheme": "vs-dark",
+				"path": "./themes/Rust Theme-color-theme.json"
+			}
+		]
+	},
+	"__metadata": {
+		"installedTimestamp": 1701916058714,
+		"size": 5652
+	}
+}
