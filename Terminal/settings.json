@@ -1,111 +1,170 @@
 {
     "$help": "https://aka.ms/terminal-documentation",
     "$schema": "https://aka.ms/terminal-profiles-schema",
-    "actions": [
+    "actions": 
+    [
         {
-            "command": "find",
-            "keys": "ctrl+f"
-        },
-        {
-            "command": {
-                "action": "copy",
-                "singleLine": false
+            "command": 
+            {
+                "action": "scrollDown"
             },
-            "keys": "ctrl+c"
+            "id": "User.scrollDown.0"
         },
         {
-            "command": "paste",
-            "keys": "ctrl+v"
-        },
-        {
-            "command": {
+            "command": 
+            {
                 "action": "splitPane",
                 "split": "auto",
                 "splitMode": "duplicate"
             },
-            "keys": "alt+shift+d"
+            "id": "User.splitPane.A6751878"
+        },
+        {
+            "command": "find",
+            "id": "User.find"
+        },
+        {
+            "command": "paste",
+            "id": "User.paste"
+        },
+        {
+            "command": 
+            {
+                "action": "newTab"
+            },
+            "id": "User.newTab.5DEADB41"
+        },
+        {
+            "command": 
+            {
+                "action": "copy",
+                "singleLine": false
+            },
+            "id": "User.copy.644BA8F2"
         },
         {
             "command": "closePane",
-            "keys": "ctrl+w"
+            "id": "User.closePane"
         },
         {
-            "command": "unbound",
-            "keys": "ctrl+shift+w"
-        },
-        {
-            "command": "unbound",
-            "keys": "ctrl+insert"
-        },
-        {
-            "command": "unbound",
-            "keys": "ctrl+shift+c"
-        },
-        {
-            "command": "unbound",
-            "keys": "ctrl+shift+f"
-        },
-        {
-            "command": "unbound",
-            "keys": "ctrl+shift+v"
-        },
-        {
-            "command": "unbound",
-            "keys": "shift+insert"
-        },
-        {
-            "command": "unbound",
-            "keys": "ctrl+shift+down"
-        },
-        {
-            "command": "unbound",
-            "keys": "ctrl+shift+up"
-        },
-        {
-            "command": "unbound",
-            "keys": "ctrl+shift+t"
-        },
-        {
-            "command": {
-                "action": "newTab"
-            },
-            "keys": "ctrl+t"
-        },
-        {
-            "command": {
-                "action": "scrollDown"
-            },
-            "keys": "ctrl+down"
-        },
-        {
-            "command": {
+            "command": 
+            {
                 "action": "scrollUp"
             },
-            "keys": "ctrl+up"
+            "id": "User.scrollUp.0"
         }
     ],
     "copyFormatting": "none",
     "copyOnSelect": false,
     "defaultProfile": "{cb7fc3d4-2cc2-40d8-8369-97485934bcf2}",
-    "experimental.rendering.forceFullRepaint": true,
+    "keybindings": 
+    [
+        {
+            "id": "User.scrollDown.0",
+            "keys": "ctrl+down"
+        },
+        {
+            "id": "User.splitPane.A6751878",
+            "keys": "alt+shift+d"
+        },
+        {
+            "id": "User.find",
+            "keys": "ctrl+f"
+        },
+        {
+            "id": null,
+            "keys": "ctrl+shift+w"
+        },
+        {
+            "id": null,
+            "keys": "ctrl+shift+f"
+        },
+        {
+            "id": "User.paste",
+            "keys": "ctrl+v"
+        },
+        {
+            "id": "User.newTab.5DEADB41",
+            "keys": "ctrl+t"
+        },
+        {
+            "id": null,
+            "keys": "ctrl+insert"
+        },
+        {
+            "id": null,
+            "keys": "ctrl+shift+c"
+        },
+        {
+            "id": null,
+            "keys": "ctrl+shift+v"
+        },
+        {
+            "id": null,
+            "keys": "shift+insert"
+        },
+        {
+            "id": null,
+            "keys": "ctrl+shift+down"
+        },
+        {
+            "id": null,
+            "keys": "ctrl+shift+up"
+        },
+        {
+            "id": null,
+            "keys": "ctrl+shift+t"
+        },
+        {
+            "id": "User.copy.644BA8F2",
+            "keys": "ctrl+c"
+        },
+        {
+            "id": "User.closePane",
+            "keys": "ctrl+w"
+        },
+        {
+            "id": "User.scrollUp.0",
+            "keys": "ctrl+up"
+        }
+    ],
     "launchMode": "maximized",
-    "profiles": {
-        "defaults": {
+    "newTabMenu": 
+    [
+        {
+            "type": "remainingProfiles"
+        }
+    ],
+    "profiles": 
+    {
+        "defaults": 
+        {
             "antialiasingMode": "cleartype",
-            "colorScheme": "One Half Dark",
+            "bellStyle": "none",
+            "colorScheme": "Rusty Theme",
             "cursorShape": "filledBox",
-            "font": {
-                "face": "JetBrainsMono NerdFont",
-                "size": 11,
+            "font": 
+            {
+                "face": "Berkeley Mono",
+                "size": 12,
                 "weight": "light"
             },
             "intenseTextStyle": "bold",
             "padding": "8",
-            "startingDirectory": "[starting directory]"
+            "startingDirectory": "D:\\dev"
         },
-        "list": [
+        "list": 
+        [
             {
-                "commandline": "[path to nu.exe]",
+                "colorScheme": "Rusty Theme",
+                "commandline": "C:\\Users\\disco\\.cargo\\bin\\nu.exe",
+                "cursorShape": "filledBox",
+                "font": 
+                {
+                    "face": "Berkeley Mono",
+                    "size": 12,
+                    "weight": "light"
+                },
                 "guid": "{cb7fc3d4-2cc2-40d8-8369-97485934bcf2}",
                 "hidden": false,
                 "icon": null,
@@ -117,10 +176,67 @@
                 "hidden": false,
                 "name": "PowerShell",
                 "source": "Windows.Terminal.PowershellCore"
+            },
+            {
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "hidden": false,
+                "name": "Windows PowerShell"
+            },
+            {
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "hidden": false,
+                "name": "Command Prompt"
             }
         ]
     },
-    "schemes": [
+    "schemes": 
+    [
+        {
+            "background": "#1F2430",
+            "black": "#191E2A",
+            "blue": "#6DCBFA",
+            "brightBlack": "#686868",
+            "brightBlue": "#73D0FF",
+            "brightCyan": "#95E6CB",
+            "brightGreen": "#BAE67E",
+            "brightPurple": "#D4BFFF",
+            "brightRed": "#F28779",
+            "brightWhite": "#FFFFFF",
+            "brightYellow": "#FFD580",
+            "cursorColor": "#FFCC66",
+            "cyan": "#90E1C6",
+            "foreground": "#CBCCC6",
+            "green": "#A6CC70",
+            "name": "Ayu Mirage",
+            "purple": "#CFBAFA",
+            "red": "#ED8274",
+            "selectionBackground": "#33415E",
+            "white": "#C7C7C7",
+            "yellow": "#FAD07B"
+        },
+        {
+            "background": "#303446",
+            "black": "#51576D",
+            "blue": "#8CAAEE",
+            "brightBlack": "#626880",
+            "brightBlue": "#8CAAEE",
+            "brightCyan": "#81C8BE",
+            "brightGreen": "#A6D189",
+            "brightPurple": "#F4B8E4",
+            "brightRed": "#E78284",
+            "brightWhite": "#A5ADCE",
+            "brightYellow": "#E5C890",
+            "cursorColor": "#F2D5CF",
+            "cyan": "#81C8BE",
+            "foreground": "#C6D0F5",
+            "green": "#A6D189",
+            "name": "Catppuccin Frappe",
+            "purple": "#F4B8E4",
+            "red": "#E78284",
+            "selectionBackground": "#626880",
+            "white": "#B5BFE2",
+            "yellow": "#E5C890"
+        },
         {
             "background": "#1D1F21",
             "black": "#0C0C0C",
@@ -145,27 +261,144 @@
             "yellow": "#C19C00"
         },
         {
-            "background": "#282C34",
-            "black": "#282C34",
-            "blue": "#61AFEF",
-            "brightBlack": "#5A6374",
-            "brightBlue": "#61AFEF",
-            "brightCyan": "#56B6C2",
-            "brightGreen": "#98C379",
-            "brightPurple": "#C678DD",
-            "brightRed": "#E06C75",
-            "brightWhite": "#DCDFE4",
-            "brightYellow": "#E5C07B",
+            "background": "#323232",
+            "black": "#353535",
+            "blue": "#6C99BB",
+            "brightBlack": "#535353",
+            "brightBlue": "#8AB7D9",
+            "brightCyan": "#DCF4FF",
+            "brightGreen": "#C2E075",
+            "brightPurple": "#EFB5F7",
+            "brightRed": "#F00C0C",
+            "brightWhite": "#FFFFFF",
+            "brightYellow": "#E1E48B",
             "cursorColor": "#FFFFFF",
-            "cyan": "#56B6C2",
-            "foreground": "#DCDFE4",
-            "green": "#98C379",
-            "name": "One Half Dark",
-            "purple": "#C678DD",
-            "red": "#E06C75",
+            "cyan": "#BED6FF",
+            "foreground": "#FFFFFF",
+            "green": "#A5C261",
+            "name": "Espresso",
+            "purple": "#D197D9",
+            "red": "#D25252",
             "selectionBackground": "#FFFFFF",
-            "white": "#DCDFE4",
-            "yellow": "#E5C07B"
+            "white": "#EEEEEC",
+            "yellow": "#FFC66D"
         },
-    ]
+        {
+            "background": "#2B2C2D",
+            "black": "#2B2C2D",
+            "blue": "#8FB1CF",
+            "brightBlack": "#5A6374",
+            "brightBlue": "#8FB1CF",
+            "brightCyan": "#56B6C2",
+            "brightGreen": "#97B18B",
+            "brightPurple": "#93779C",
+            "brightRed": "#E06C75",
+            "brightWhite": "#C5C5C5",
+            "brightYellow": "#F0C47D",
+            "cursorColor": "#F0F0F0",
+            "cyan": "#56B6C2",
+            "foreground": "#C5C5C5",
+            "green": "#97B18B",
+            "name": "Rusty Theme",
+            "purple": "#93779C",
+            "red": "#E06C75",
+            "selectionBackground": "#F0F0F0",
+            "white": "#C5C5C5",
+            "yellow": "#F0C47D"
+        },
+        {
+            "background": "#282C35",
+            "black": "#7F7F7F",
+            "blue": "#6699CC",
+            "brightBlack": "#7F7F7F",
+            "brightBlue": "#6699CC",
+            "brightCyan": "#5FB3B3",
+            "brightGreen": "#A9CFA4",
+            "brightPurple": "#F1A5AB",
+            "brightRed": "#E15A60",
+            "brightWhite": "#D4D4D4",
+            "brightYellow": "#FFE2A9",
+            "cursorColor": "#C7C7C7",
+            "cyan": "#5FB3B3",
+            "foreground": "#D4D4D4",
+            "green": "#A9CFA4",
+            "name": "Subliminal",
+            "purple": "#F1A5AB",
+            "red": "#E15A60",
+            "selectionBackground": "#484E5B",
+            "white": "#D4D4D4",
+            "yellow": "#FFE2A9"
+        },
+        {
+            "background": "#300A24",
+            "black": "#171421",
+            "blue": "#0037DA",
+            "brightBlack": "#767676",
+            "brightBlue": "#08458F",
+            "brightCyan": "#2C9FB3",
+            "brightGreen": "#26A269",
+            "brightPurple": "#A347BA",
+            "brightRed": "#C01C28",
+            "brightWhite": "#F2F2F2",
+            "brightYellow": "#A2734C",
+            "cursorColor": "#FFFFFF",
+            "cyan": "#3A96DD",
+            "foreground": "#FFFFFF",
+            "green": "#26A269",
+            "name": "Ubuntu-18.04-ColorScheme",
+            "purple": "#881798",
+            "red": "#C21A23",
+            "selectionBackground": "#FFFFFF",
+            "white": "#CCCCCC",
+            "yellow": "#A2734C"
+        },
+        {
+            "background": "#300A24",
+            "black": "#171421",
+            "blue": "#0037DA",
+            "brightBlack": "#767676",
+            "brightBlue": "#08458F",
+            "brightCyan": "#2C9FB3",
+            "brightGreen": "#26A269",
+            "brightPurple": "#A347BA",
+            "brightRed": "#C01C28",
+            "brightWhite": "#F2F2F2",
+            "brightYellow": "#A2734C",
+            "cursorColor": "#FFFFFF",
+            "cyan": "#3A96DD",
+            "foreground": "#FFFFFF",
+            "green": "#26A269",
+            "name": "Ubuntu-ColorScheme",
+            "purple": "#881798",
+            "red": "#C21A23",
+            "selectionBackground": "#FFFFFF",
+            "white": "#CCCCCC",
+            "yellow": "#A2734C"
+        },
+        {
+            "background": "#2E3440",
+            "black": "#3B4252",
+            "blue": "#81A1C1",
+            "brightBlack": "#4C566A",
+            "brightBlue": "#81A1C1",
+            "brightCyan": "#8FBCBB",
+            "brightGreen": "#A3BE8C",
+            "brightPurple": "#B48EAD",
+            "brightRed": "#BF616A",
+            "brightWhite": "#ECEFF4",
+            "brightYellow": "#EBCB8B",
+            "cursorColor": "#ECEFF4",
+            "cyan": "#88C0D0",
+            "foreground": "#D8DEE9",
+            "green": "#A3BE8C",
+            "name": "nord",
+            "purple": "#B48EAD",
+            "red": "#BF616A",
+            "selectionBackground": "#ECEFF4",
+            "white": "#E5E9F0",
+            "yellow": "#EBCB8B"
+        }
+    ],
+    "theme": "dark",
+    "themes": []
 }

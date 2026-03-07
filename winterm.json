@@ -1,0 +1,23 @@
+{
+  "name": "Custom",
+  "black": "#2b2c2d",
+  "red": "#e06c75",
+  "green": "#97b18b",
+  "yellow": "#f0c47d",
+  "blue": "#8fb1cf",
+  "purple": "#93779c",
+  "cyan": "#56b6c2",
+  "white": "#c5c5c5",
+  "brightBlack": "#5a6374",
+  "brightRed": "#e06c75",
+  "brightGreen": "#97b18b",
+  "brightYellow": "#f0c47d",
+  "brightBlue": "#8fb1cf",
+  "brightPurple": "#93779c",
+  "brightCyan": "#56b6c2",
+  "brightWhite": "#c5c5c5",
+  "background": "#2b2c2d",
+  "foreground": "#c5c5c5",
+  "cursorColor": "#c5c5c5",
+  "selectionBackground": "#c5c5c5"
+}

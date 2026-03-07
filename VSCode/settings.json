@@ -3,8 +3,8 @@
     "editor.suggestSelection": "first",
     "vsintellicode.modify.editor.suggestSelection": "automaticallyOverrodeDefaultValue",
     "workbench.iconTheme": "material-icon-theme",
-    "terminal.integrated.fontFamily": "JetBrainsMono NerdFont",
-    "editor.fontFamily": "JetBrainsMono NerdFont",
+    "terminal.integrated.fontFamily": "Berkeley Mono",
+    "editor.fontFamily": "Berkeley Mono",
     "editor.fontLigatures": true,
     "terminal.integrated.gpuAcceleration": "on",
     "diffEditor.ignoreTrimWhitespace": false,
@@ -15,33 +15,29 @@
         "**/.factorypath": true
     },
     "security.workspace.trust.untrustedFiles": "open",
+    "processing.py.jarPath": "D:\\processing\\processing.py-3017\\processing-py.jar",
     "debug.onTaskErrors": "abort",
-    "editor.formatOnSave": true,
     "calva.highlight.enableBracketColors": false,
     "editor.bracketPairColorization.enabled": false,
     "editor.minimap.enabled": false,
-    "terminal.external.windowsExec": "[path to wt.exe]",
+    "terminal.external.windowsExec": "C:\\Users\\disco\\AppData\\Local\\Microsoft\\WindowsApps\\wt.exe",
     "terminal.integrated.defaultProfile.windows": "PowerShell",
     "rust-analyzer.inlayHints.chainingHints.enable": false,
     "rust-analyzer.inlayHints.parameterHints.enable": false,
     "rust-analyzer.inlayHints.typeHints.enable": false,
     "editor.inlayHints.enabled": "off",
     "zenMode.hideLineNumbers": false,
-    "zenMode.hideTabs": false,
-    "debug.console.fontFamily": "JetBrainsMono NerdFont",
-    "editor.inlayHints.fontFamily": "JetBrainsMono NerdFont",
-    "scm.inputFontFamily": "JetBrainsMono NerdFont",
-    "notebook.outputFontFamily": "JetBrainsMono NerdFont",
-    "workbench.colorTheme": "Darcula",
-    "editor.lightbulb.enabled": false,
+    "debug.console.fontFamily": "Berkeley Mono",
+    "editor.inlayHints.fontFamily": "Berkeley Mono",
+    "scm.inputFontFamily": "Berkeley Mono",
+    "editor.lightbulb.enabled": "off",
     "scm.countBadge": "off",
     "editor.cursorStyle": "block",
     "editor.codeLens": false,
-    "editor.codeLensFontFamily": "JetBrainsMono NerdFont",
+    "editor.codeLensFontFamily": "Berkeley Mono",
     "editor.hover.delay": 150,
     "editor.cursorBlinking": "solid",
     "workbench.hover.delay": 300,
-    "workbench.layoutControl.enabled": false,
     "workbench.startupEditor": "none",
     "workbench.preferredDarkColorTheme": "Darcula",
     "workbench.preferredHighContrastColorTheme": "Darcula",
@@ -51,12 +47,60 @@
     "terminal.integrated.profiles.windows": {
         "PowerShell": {
             "source": "PowerShell",
-            "args": [
-                "-NoLogo"
-            ]
+            "args": ["-NoLogo"]
         }
     },
     "terminal.integrated.persistentSessionReviveProcess": "never",
+    "python.defaultInterpreterPath": "c:\\Windows\\py.exe",
     "files.eol": "\n",
+    "files.associations": {
+        "input": "plaintext",
+        "server.cfg": "plaintext"
+    },
     "workbench.editor.languageDetection": false,
+    "remote.SSH.remotePlatform": {
+        "remote-32.dcs.warwick.ac.uk": "linux"
+    },
+    "vscode-ahk-plus.executePath": "C:/Program Files/AutoHotkey/v2\\AutoHotkey64.exe",
+    "vscode-ahk-plus.documentPath": "C:/Program Files/AutoHotkey/v2/AutoHotkey.chm",
+    "[python]": {
+        "editor.formatOnType": true
+    },
+    "discord.removeTimestamp": true,
+    "git.openRepositoryInParentFolders": "always",
+    "workbench.layoutControl.enabled": false,
+    "window.commandCenter": false,
+    "workbench.colorTheme": "Rust Theme",
+    "rust-analyzer.showUnlinkedFileNotification": false,
+    "liveServer.settings.donotShowInfoMsg": true,
+    "haskell.manageHLS": "PATH",
+    "editor.formatOnSave": true,
+    "editor.detectIndentation": false,
+    "[typst]": {
+        "editor.wordWrap": "on",
+        "editor.tabSize": 4,
+        "editor.wordSeparators": "`~!@#$%^&*()=+[{]}\\|;:'\",.<>/?"
+    },
+    "editor.accessibilitySupport": "off",
+    "[html]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "prettier.tabWidth": 4,
+    "[css]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[typescript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[lean4]": {
+        "editor.unicodeHighlight.ambiguousCharacters": false,
+        "editor.tabSize": 2
+    },
+    "typst-lsp.experimentalFormatterMode": "on",
+    "[typst-code]": {
+        "editor.wordSeparators": "`~!@#$%^&*()=+[{]}\\|;:'\",.<>/?"
+    },
+    "tinymist.preview.scrollSync": "never",
+    "redhat.telemetry.enabled": false,
+    "workbench.editor.empty.hint": "hidden"
 }
