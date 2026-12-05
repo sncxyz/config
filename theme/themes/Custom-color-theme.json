@@ -1,0 +1,308 @@
+{
+    "name": "Custom Theme",
+    "semanticHighlighting": true,
+    "colors": {
+        "editor.background": "#2B2C2D",
+        "editor.foreground": "#C5C5C5",
+        "editor.selectionBackground": "#204182cc",
+        "editor.lineHighlightBackground": "#ffffff0b",
+        "editorGutter.background": "#ffffff0b",
+        "titleBar.activeBackground": "#ffffff1a",
+        "titleBar.inactiveBackground": "#ffffff10",
+        "titleBar.activeForeground": "#C5C5C5",
+        "sideBar.border": "#ffffff1a",
+        "sideBar.background": "#2B2C2D",
+        "statusBar.foreground": "#C5C5C5",
+        "statusBar.background": "#ffffff1a",
+        "tab.activeBackground": "#ffffff1a",
+        "tab.inactiveBackground": "#ffffff0b",
+        "editorSuggestWidget.background": "#303030",
+        "editorSuggestWidget.highlightForeground": "#cc6e2f",
+        "editorSuggestWidget.selectedBackground": "#204182cc",
+        "badge.background": "#ffffff1a",
+        "activityBar.background": "#ffffff1a",
+        "activityBarBadge.background": "#007acc"
+    },
+    "tokenColors": [
+        {
+            "name": "Comment",
+            "scope": "comment",
+            "settings": {
+                "foreground": "#757575"
+            }
+        },
+        {
+            "name": "Operator",
+            "scope": "keyword.operator",
+            "settings": {
+                "foreground": "#C5C5C5"
+            }
+        },
+        {
+            "name": "String",
+            "scope": "string",
+            "settings": {
+                "foreground": "#769368"
+            }
+        },
+        {
+            "name": "String Interpolation Punctuation",
+            "scope": "punctuation.declaration.interpolation.rust",
+            "settings": {
+                "foreground": "#97B18B"
+            }
+        },
+        {
+            "name": "String Interpolation",
+            "scope": "meta.interpolation.rust",
+            "settings": {
+                "foreground": "#C5C5C5"
+            }
+        },
+        {
+            "name": "Number",
+            "scope": "constant",
+            "settings": {
+                "foreground": "#C5C5C5"
+            }
+        },
+        {
+            "name": "Attribute Punctuation",
+            "scope": "meta.attribute.rust",
+            "settings": {
+                "foreground": "#C5C5C5"
+            }
+        },
+        {
+            "name": "Built-in constant",
+            "scope": "constant.language",
+            "settings": {
+                "foreground": "#E4A46C"
+            }
+        },
+        {
+            "name": "Keyword",
+            "scope": "keyword, storage.modifier, storage.type",
+            "settings": {
+                "foreground": "#E4A46C"
+            }
+        },
+        {
+            "name": "Type",
+            "scope": "entity.name.type, meta.return.type, meta.type.annotation, meta.type.parameters, support.type.primitive",
+            "settings": {
+                "foreground": "#8FB1CF"
+            }
+        },
+        {
+            "name": "Function",
+            "scope": "support.function, entity.name.function",
+            "settings": {
+                "foreground": "#F0C47D"
+            }
+        },
+    ],
+    "semanticTokenColors": {
+        // Rust attributes
+        "attribute:rust": "#C5C5C5",
+        "function.attribute:rust": "#C5C5C5",
+        "*.attribute:rust": "#C5C5C5",
+        "derive:rust": "#97B18B",
+        "string:rust": "#769368",
+        // Rust keywords
+        "keyword:rust": "#E4A46C",
+        // Rust modules
+        "namespace:rust": "#C5C5C5",
+        // Rust types
+        "builtinType:rust": "#8FB1CF",
+        "type:rust": "#8FB1CF",
+        "typeParameter:rust": "#8FB1CF",
+        "struct:rust": "#8FB1CF",
+        "enum:rust": "#8FB1CF",
+        // Rust traits
+        "interface:rust": "#97B18B",
+        // Rust lifetimes
+        "lifetime:rust": "#8fb1ce",
+        // Rust enum variants
+        "enumMember:rust": "#97B18B",
+        // Rust functions
+        "function:rust": "#F0C47D",
+        "macro:rust": "#F0C47D",
+        "method:rust": "#F0C47D",
+        // Rust variables
+        "variable:rust": "#c5c5c5",
+        "property:rust": "#C5C5C5",
+        "member:rust": "#C5C5C5",
+        // Rust labels
+        "label:rust": "#C5C5C5",
+        // Rust doc comment code
+        "*.injected:rust": "#757575",
+        // // Feld keywords (same as Rust)
+        // "keyword:feld": "#E4A46C",
+        // // Feld functions (same as Rust)
+        // "function:feld": "#F0C47D",
+        // "function.declaration:feld": {
+        //     "foreground": "#F0C47D",
+        //     "fontStyle": "underline"
+        // },
+        // // Feld types (same as Rust)
+        // "type:feld": "#8FB1CF",
+        // "type.declaration:feld": {
+        //     "foreground": "#8FB1CF",
+        //     "fontStyle": "underline"
+        // },
+        // // Feld variables and parameters: warm family, parameters pinker
+        // "variable:feld": "#E0D3C2",
+        // "variable.declaration:feld": {
+        //     "foreground": "#E0D3C2",
+        //     "fontStyle": "underline"
+        // },
+        // "parameter:feld": "#DBB5A4",
+        // "parameter.declaration:feld": {
+        //     "foreground": "#DBB5A4",
+        //     "fontStyle": "underline"
+        // },
+        // // Unresolved: neutral grey, well above comment grey, below punctuation
+        // "variable.unresolved:feld": "#9A9A9A",
+        // // Feld properties (sage green)
+        // "property:feld": "#A3BE95",
+        // "property.declaration:feld": {
+        //     "foreground": "#A3BE95",
+        //     "fontStyle": "underline"
+        // },
+        // // Feld namespaces (rose/mauve)
+        // "namespace:feld": "#C49AAE",
+        // "namespace.declaration:feld": {
+        //     "foreground": "#C49AAE",
+        //     "fontStyle": "underline"
+        // },
+        // // Feld numbers (aqua)
+        // "number:feld": "#7FC4BC",
+        // // Feld strings (same as Rust)
+        // "string:feld": "#769368",
+        // // Feld comments (same as Rust doc comment grey)
+        // "comment:feld": "#757575",
+        // // Feld operators: purple family, resolved kinds only
+        // "operator:feld": "#9A9A9A", // unclassified/unresolved, same grey as unresolved variables
+        // "operator.globalOperator:feld": "#C9A7E6", // light purple
+        // "operator.localOperator:feld": "#9C7CC4", // darker version of the same purple
+        // "operator.localOperator.declaration:feld": {
+        //     "foreground": "#9C7CC4",
+        //     "fontStyle": "underline"
+        // },
+        // "operator.builtInOperator:feld": "#E08FBF" // pink-magenta, neighbouring hue
+        //
+        // // Control and callables
+        // "keyword:feld": "#F79A5E",
+        // "function:feld": "#F2C85B",
+        // "function.declaration:feld": {
+        //     "foreground": "#F2C85B",
+        //     "fontStyle": "underline"
+        // },
+        // // Constants: function-like hue, variable-like lightness
+        // "variable.readonly:feld": "#CFDD99",
+        // "variable.readonly.declaration:feld": {
+        //     "foreground": "#CFDD99",
+        //     "fontStyle": "underline"
+        // },
+        // // Literals and literal-like names
+        // "string:feld": "#82A37E",
+        // "number:feld": "#ADDDA7",
+        // "type:feld": "#5BD5A0",
+        // "type.declaration:feld": {
+        //     "foreground": "#5BD5A0",
+        //     "fontStyle": "underline"
+        // },
+        // // Namespace: dull teal-green
+        // "namespace:feld": "#6AA9A4",
+        // "namespace.declaration:feld": {
+        //     "foreground": "#6AA9A4",
+        //     "fontStyle": "underline"
+        // },
+        // // Value names: variable (deeper blue) and parameter (pale blue)
+        // "variable:feld": "#74B3DE",
+        // "variable.declaration:feld": {
+        //     "foreground": "#74B3DE",
+        //     "fontStyle": "underline"
+        // },
+        // "parameter:feld": "#ABCEF9",
+        // "parameter.declaration:feld": {
+        //     "foreground": "#ABCEF9",
+        //     "fontStyle": "underline"
+        // },
+        // // Property: periwinkle, between blue variables and violet global operators
+        // "property:feld": "#A9A8F4",
+        // "property.declaration:feld": {
+        //     "foreground": "#A9A8F4",
+        //     "fontStyle": "underline"
+        // },
+        // // Operators: one violet family
+        // "operator.builtInOperator:feld": "#BCA3CC",
+        // "operator.globalOperator:feld": "#EABFF8",
+        // "operator.localOperator:feld": "#C38ADF",
+        // "operator.localOperator.declaration:feld": {
+        //     "foreground": "#C38ADF",
+        //     "fontStyle": "underline"
+        // },
+        // // Not yet meaningful: cool-tinted greys
+        // "comment:feld": "#6F7885",
+        // "variable.unresolved:feld": "#99A2AF",
+        // "operator:feld": "#99A2AF"
+        // Control and callables
+        "keyword:feld": "#EF9E6C",
+        "function:feld": "#EEC96F",
+        "function.declaration:feld": {
+            "foreground": "#EEC96F",
+            "fontStyle": "underline"
+        },
+        // Constants: function-like hue, variable-like lightness
+        "variable.readonly:feld": "#CFDCA1",
+        "variable.readonly.declaration:feld": {
+            "foreground": "#CFDCA1",
+            "fontStyle": "underline"
+        },
+        // Literals and literal-like names
+        "string:feld": "#85A281",
+        "number:feld": "#B1DBAC",
+        "type:feld": "#6DD2A3",
+        "type.declaration:feld": {
+            "foreground": "#6DD2A3",
+            "fontStyle": "underline"
+        },
+        // Namespace: dull teal-green
+        "namespace:feld": "#72A7A3",
+        "namespace.declaration:feld": {
+            "foreground": "#72A7A3",
+            "fontStyle": "underline"
+        },
+        // Value names: variable (deeper blue) and parameter (pale blue)
+        "variable:feld": "#7DB2D8",
+        "variable.declaration:feld": {
+            "foreground": "#7DB2D8",
+            "fontStyle": "underline"
+        },
+        "parameter:feld": "#AFCDF3",
+        "parameter.declaration:feld": {
+            "foreground": "#AFCDF3",
+            "fontStyle": "underline"
+        },
+        // Property: periwinkle, between blue variables and violet global operators
+        "property:feld": "#A9A9EB",
+        "property.declaration:feld": {
+            "foreground": "#A9A9EB",
+            "fontStyle": "underline"
+        },
+        // Operators: one violet family
+        "operator.builtInOperator:feld": "#BAA4C8",
+        "operator.globalOperator:feld": "#E7C1F3",
+        "operator.localOperator:feld": "#BF8ED8",
+        "operator.localOperator.declaration:feld": {
+            "foreground": "#BF8ED8",
+            "fontStyle": "underline"
+        },
+        // Not yet meaningful: cool-tinted greys
+        "comment:feld": "#72787E",
+        "variable.unresolved:feld": "#9CA2A9",
+        "operator:feld": "#9CA2A9"
+    }
+}
